@@ -8,10 +8,10 @@
 | 多行文本                 | 使用 `\n` 换行          | `&a第一行\n&b第二行`            |
 | `#ICON:<物品>`         | 显示物品图标（ItemDisplay） | `#ICON:DIAMOND`           |
 | `#BLOCK:<方块>`        | 显示方块（BlockDisplay）  | `#BLOCK:STONE`            |
-| `#HEAD:<类型>:<值>`     | 显示玩家头颅              | `#HEAD:PLAYER:Notch`      |
+| `#HEAD:<类型>:<值>`     | 显示玩家头颅              | `#HEAD:PLAYER:oolongho`      |
 | `#HEAD:URL:<Base64>` | 显示自定义皮肤头颅           | `#HEAD:URL:eyJ0ZXh0...`   |
 | `#HEAD:HDB:<ID>`     | HeadDatabase 头颅     | `#HEAD:HDB:12345`         |
-| `#SMALLHEAD:...`     | 小型头颅显示              | `#SMALLHEAD:PLAYER:Notch` |
+| `#SMALLHEAD:...`     | 小型头颅显示              | `#SMALLHEAD:PLAYER:oolongho` |
 | `#ENTITY:<实体类型>`     | 显示实体                | `#ENTITY:ZOMBIE`          |
 | `#NEXT`              | 下一页按钮               | `#NEXT 下一页`               |
 | `#PREV`              | 上一页按钮               | `#PREV 上一页`               |
