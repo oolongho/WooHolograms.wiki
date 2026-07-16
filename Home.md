@@ -1,5 +1,7 @@
 # WooHolograms Wiki
 
+🍵一款多功能、有GUI的新一代全息图插件 | Paper / Folia 1.21+
+
 [简体中文](zh-命令手册) | [English](en-Commands)
 
 ***
