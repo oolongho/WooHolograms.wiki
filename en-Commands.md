@@ -13,21 +13,21 @@ WooHolograms' main command supports the following aliases — use any of them:
 
 **Quick usage**: A player can simply type `/wh` (without any arguments) to open the GUI manager. The console will display help instead.
 
-All commands below use `/wh` as the prefix. Commands marked with 🖥️ are player-only.
+All commands below use `/wh` as the prefix. Commands marked with are player-only.
 
 ## Basic Commands
 
 | Command | Description | Permission |
 | --- | --- | --- |
-| 🖥️ `/wh create <name> [content]` | Create a hologram at the player's location, with optional initial content | `wooholograms.command.create` |
+| `/wh create <name> [content]` | Create a hologram at the player's location, with optional initial content | `wooholograms.command.create` |
 | `/wh delete <name>` | Delete a hologram | `wooholograms.command.delete` |
 | `/wh copy <source> <target>` | Clone a hologram | `wooholograms.command.copy` |
-| 🖥️ `/wh near [range]` | Find nearby holograms (default range 10 blocks) | `wooholograms.command.near` |
+| `/wh near [range]` | Find nearby holograms (default range 10 blocks) | `wooholograms.command.near` |
 | `/wh list [page]` | List all holograms | `wooholograms.command.list` |
 | `/wh info <name>` | View hologram details | `wooholograms.command.info` |
 | `/wh enable <name>` | Enable a hologram | `wooholograms.command.enable` |
 | `/wh disable <name>` | Disable a hologram | `wooholograms.command.disable` |
-| 🖥️ `/wh gui [name]` | Open GUI. Without a name opens the list; with a name opens the editor directly | `wooholograms.command.gui` |
+| `/wh gui [name]` | Open GUI. Without a name opens the list; with a name opens the editor directly | `wooholograms.command.gui` |
 | `/wh reload` | Reload config | `wooholograms.command.reload` |
 | `/wh help` | Show help | None |
 
@@ -35,7 +35,7 @@ All commands below use `/wh` as the prefix. Commands marked with 🖥️ are pla
 
 | Command | Description | Permission |
 | --- | --- | --- |
-| 🖥️ `/wh movehere <name>` | Move a hologram to the player's current location | `wooholograms.command.movehere` |
+| `/wh movehere <name>` | Move a hologram to the player's current location | `wooholograms.command.movehere` |
 | `/wh moveto <name> <x> <y> <z> [world]` | Move a hologram to the specified coordinates; omitting world defaults to current | `wooholograms.command.moveto` |
 | `/wh teleport <name>` | Teleport to a hologram's location | `wooholograms.command.teleport` |
 

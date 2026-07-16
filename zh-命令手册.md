@@ -13,21 +13,21 @@ WooHolograms 的主命令支持以下别名，任选其一即可：
 
 **快捷用法**：玩家直接输入 `/wh`（不带任何参数）即可打开 GUI 管理界面。控制台执行则显示帮助。
 
-以下命令统一以 `/wh` 为前缀进行说明。标注 🖥️ 的为玩家专属命令。
+以下命令统一以 `/wh` 为前缀进行说明。标注 的为玩家专属命令。
 
 ## 基础命令
 
 | 命令 | 描述 | 权限 |
 | --- | --- | --- |
-| 🖥️ `/wh create <名称> [内容]` | 在玩家当前位置创建全息图，可指定初始内容 | `wooholograms.command.create` |
+| `/wh create <名称> [内容]` | 在玩家当前位置创建全息图，可指定初始内容 | `wooholograms.command.create` |
 | `/wh delete <名称>` | 删除全息图 | `wooholograms.command.delete` |
 | `/wh copy <源名称> <目标名称>` | 克隆全息图 | `wooholograms.command.copy` |
-| 🖥️ `/wh near [范围]` | 查找附近的全息图（默认范围 10 格） | `wooholograms.command.near` |
+| `/wh near [范围]` | 查找附近的全息图（默认范围 10 格） | `wooholograms.command.near` |
 | `/wh list [页码]` | 列出所有全息图 | `wooholograms.command.list` |
 | `/wh info <名称>` | 查看全息图详细信息 | `wooholograms.command.info` |
 | `/wh enable <名称>` | 启用全息图 | `wooholograms.command.enable` |
 | `/wh disable <名称>` | 禁用全息图 | `wooholograms.command.disable` |
-| 🖥️ `/wh gui [名称]` | 打开 GUI。不带名称打开列表，带名称直接进入编辑 | `wooholograms.command.gui` |
+| `/wh gui [名称]` | 打开 GUI。不带名称打开列表，带名称直接进入编辑 | `wooholograms.command.gui` |
 | `/wh reload` | 重载配置 | `wooholograms.command.reload` |
 | `/wh help` | 显示帮助信息 | 无 |
 
@@ -35,7 +35,7 @@ WooHolograms 的主命令支持以下别名，任选其一即可：
 
 | 命令 | 描述 | 权限 |
 | --- | --- | --- |
-| 🖥️ `/wh movehere <名称>` | 将全息图移动到玩家当前位置 | `wooholograms.command.movehere` |
+| `/wh movehere <名称>` | 将全息图移动到玩家当前位置 | `wooholograms.command.movehere` |
 | `/wh moveto <名称> <x> <y> <z> [世界]` | 将全息图移动到指定坐标，省略世界默认当前世界 | `wooholograms.command.moveto` |
 | `/wh teleport <名称>` | 传送到全息图位置 | `wooholograms.command.teleport` |
 
