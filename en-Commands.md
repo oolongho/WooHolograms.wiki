@@ -11,9 +11,7 @@ WooHolograms' main command supports the following aliases — use any of them:
 | `/holo` | Shorthand |
 | `/wh` | Shortest (recommended) |
 
-**Quick usage**: A player can simply type `/wh` (without any arguments) to open the GUI manager. The console will display help instead.
-
-All commands below use `/wh` as the prefix. Commands marked with are player-only.
+**Quick Usage**: Simply input the main command to open the GUI management interface. Executing it from the console will display the help.
 
 ## Basic Commands
 
