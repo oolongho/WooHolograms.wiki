@@ -8,10 +8,10 @@
 | Multi-line text      | Use `\n` for line breaks       | `&aLine1\n&bLine2`          |
 | `#ICON:<item>`       | Display item icon (ItemDisplay)| `#ICON:DIAMOND`             |
 | `#BLOCK:<block>`     | Display block (BlockDisplay)   | `#BLOCK:STONE`              |
-| `#HEAD:<type>:<value>` | Display player head          | `#HEAD:PLAYER:Notch`        |
+| `#HEAD:<type>:<value>` | Display player head          | `#HEAD:PLAYER:oolongho`        |
 | `#HEAD:URL:<Base64>` | Custom skin head               | `#HEAD:URL:eyJ0ZXh0...`     |
 | `#HEAD:HDB:<ID>`     | HeadDatabase head              | `#HEAD:HDB:12345`           |
-| `#SMALLHEAD:...`     | Small head display             | `#SMALLHEAD:PLAYER:Notch`   |
+| `#SMALLHEAD:...`     | Small head display             | `#SMALLHEAD:PLAYER:oolongho`   |
 | `#ENTITY:<type>`     | Display entity                 | `#ENTITY:ZOMBIE`            |
 | `#NEXT`              | Next page button               | `#NEXT Next`                |
 | `#PREV`              | Previous page button           | `#PREV Previous`            |
