@@ -32,7 +32,12 @@ HologramPage page = holo.getPage(0);
 page.addLine("&aWelcome!");
 page.addLine("#ICON:DIAMOND");
 page.addLine("#BLOCK:GOLD_BLOCK");
-page.addLine("#NEXT Next Page");
+
+// Page button: create text line + add NEXT_PAGE action
+HologramLine nextLine = page.addLine("&aNext Page");
+if (nextLine != null) {
+    nextLine.addAction(ClickType.ANY, new Action(ActionType.NEXT_PAGE, holo.getName()));
+}
 
 // Set hologram-level Display properties
 holo.setScale(1.5f, 1.5f, 1.0f);           // Scale

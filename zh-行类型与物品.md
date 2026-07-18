@@ -13,8 +13,8 @@
 | `#HEAD:HDB:<ID>`     | HeadDatabase 头颅     | `#HEAD:HDB:12345`         |
 | `#SMALLHEAD:...`     | 小型头颅显示              | `#SMALLHEAD:PLAYER:oolongho` |
 | `#ENTITY:<实体类型>`     | 显示实体                | `#ENTITY:ZOMBIE`          |
-| `#NEXT`              | 下一页按钮               | `#NEXT 下一页`               |
-| `#PREV`              | 上一页按钮               | `#PREV 上一页`               |
+
+> **翻页按钮**：创建普通文本行（如 `&a下一页`），然后在动作管理中添加 `NEXT_PAGE` 或 `PREV_PAGE` 动作即可。
 
 ## 物品参数
 

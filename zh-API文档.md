@@ -32,7 +32,12 @@ HologramPage page = holo.getPage(0);
 page.addLine("&a欢迎！");
 page.addLine("#ICON:DIAMOND");
 page.addLine("#BLOCK:GOLD_BLOCK");
-page.addLine("#NEXT 下一页");
+
+// 翻页按钮：创建文本行 + 添加 NEXT_PAGE 动作
+HologramLine nextLine = page.addLine("&a下一页");
+if (nextLine != null) {
+    nextLine.addAction(ClickType.ANY, new Action(ActionType.NEXT_PAGE, holo.getName()));
+}
 
 // 设置全息图级别 Display 属性
 holo.setScale(1.5f, 1.5f, 1.0f);           // 缩放

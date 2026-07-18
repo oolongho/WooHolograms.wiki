@@ -13,8 +13,8 @@
 | `#HEAD:HDB:<ID>`     | HeadDatabase head              | `#HEAD:HDB:12345`           |
 | `#SMALLHEAD:...`     | Small head display             | `#SMALLHEAD:PLAYER:oolongho`   |
 | `#ENTITY:<type>`     | Display entity                 | `#ENTITY:ZOMBIE`            |
-| `#NEXT`              | Next page button               | `#NEXT Next`                |
-| `#PREV`              | Previous page button           | `#PREV Previous`            |
+
+> **Page buttons**: Create a plain text line (e.g. `&aNext`), then add a `NEXT_PAGE` or `PREV_PAGE` action in the action manager.
 
 ## Item Parameters
 
