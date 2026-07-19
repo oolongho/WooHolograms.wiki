@@ -80,6 +80,8 @@ WooHolograms 的主命令支持以下别名，任选其一即可：
 | `/wh addaction <名称> <页码> <点击类型> <动作类型> [值]` | 添加点击动作，详见下方参数说明 | `wooholograms.command.addaction` |
 | `/wh deleteaction <名称> <页码> <点击类型> <索引>` | 删除指定动作 | `wooholograms.command.deleteaction` |
 
+> **行级动作**：以上命令仅作用于页面级动作。若需为单行配置点击动作，请通过 GUI 进入「LineEdit → 行动作管理」操作。
+
 ## 工具命令
 
 | 命令 | 描述 | 权限 |

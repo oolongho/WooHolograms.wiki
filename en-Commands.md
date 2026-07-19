@@ -79,6 +79,8 @@ WooHolograms' main command supports the following aliases — use any of them:
 | `/wh addaction <name> <page> <click_type> <action_type> [value]` | Add a click action, see parameter details below | `wooholograms.command.addaction` |
 | `/wh deleteaction <name> <page> <click_type> <index>` | Delete an action | `wooholograms.command.deleteaction` |
 
+> **Per-line actions**: The above commands only apply to page-level actions. To configure click actions for a single line, use the GUI via "LineEdit → Line Action Management".
+
 ## Utility Commands
 
 | Command | Description | Permission |
