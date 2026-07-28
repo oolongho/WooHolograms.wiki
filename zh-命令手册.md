@@ -65,7 +65,7 @@ WooHolograms 的主命令支持以下别名，任选其一即可：
 | `/wh setrange <名称> <范围>` | 设置显示范围（格） | `wooholograms.command.setrange` |
 | `/wh setinterval <名称> <tick>` | 设置变量更新间隔（tick） | `wooholograms.command.setinterval` |
 | `/wh setpermission <名称> [权限]` | 设置查看权限，不带权限参数则清除 | `wooholograms.command.setpermission` |
-| `/wh setfacing <名称> <模式> [角度]` | 设置朝向模式，详见下方参数说明 | `wooholograms.command.setfacing` |
+| `/wh setfacing <名称> <模式> <yaw> [pitch]` | 设置朝向模式，详见下方参数说明 | `wooholograms.command.setfacing` |
 | `/wh setdoublesided <名称> <true\|false>` | 设置双面显示 | `wooholograms.command.setdoublesided` |
 | `/wh setscale <名称> [行号] <x> <y> <z>` | 设置缩放。带行号设置行级，不带设置全息图级 | `wooholograms.command.setscale` |
 | `/wh setshadow <名称> [行号] <半径> <强度>` | 设置阴影半径和强度 | `wooholograms.command.setshadow` |
@@ -95,12 +95,17 @@ WooHolograms 的主命令支持以下别名，任选其一即可：
 
 | 模式 | 说明 |
 | --- | --- |
-| `fixed_angle` | 固定角度，需额外指定角度参数（0-360 度） |
+| `fixed_angle` | 固定角度，需额外指定 yaw 参数（0-360 度），可选 pitch 参数（-90~90 度） |
 | `horizontal` | 水平跟随，始终面向玩家水平方向 |
 | `vertical` | 垂直跟随，始终面向玩家垂直方向 |
 | `all` | 完全跟随，始终面向玩家 |
 
-示例：`/wh setfacing spawn fixed_angle 90`
+- `yaw`：水平角度（0-360 度），仅 `fixed_angle` 模式必填
+- `pitch`：垂直倾斜角度（-90~90 度），仅 `fixed_angle` 模式可选，不填则保留原值
+
+示例：
+- `/wh setfacing spawn fixed_angle 90` — 水平旋转 90°，pitch 保留原值
+- `/wh setfacing spawn fixed_angle 90 90` — 水平 90° + 垂直 90°
 
 ### 点击类型
 

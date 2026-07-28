@@ -64,7 +64,7 @@ WooHolograms' main command supports the following aliases — use any of them:
 | `/wh setrange <name> <range>` | Set view range (blocks) | `wooholograms.command.setrange` |
 | `/wh setinterval <name> <tick>` | Set variable update interval (ticks) | `wooholograms.command.setinterval` |
 | `/wh setpermission <name> [permission]` | Set view permission; omit to clear | `wooholograms.command.setpermission` |
-| `/wh setfacing <name> <mode> [angle]` | Set facing mode, see parameter details below | `wooholograms.command.setfacing` |
+| `/wh setfacing <name> <mode> <yaw> [pitch]` | Set facing mode, see parameter details below | `wooholograms.command.setfacing` |
 | `/wh setdoublesided <name> <true\|false>` | Set double-sided display | `wooholograms.command.setdoublesided` |
 | `/wh setscale <name> [line] <x> <y> <z>` | Set scale. With line number sets line-level; without sets hologram-level | `wooholograms.command.setscale` |
 | `/wh setshadow <name> [line] <radius> <strength>` | Set shadow radius and strength | `wooholograms.command.setshadow` |
@@ -94,12 +94,17 @@ WooHolograms' main command supports the following aliases — use any of them:
 
 | Mode | Description |
 | --- | --- |
-| `fixed_angle` | Fixed angle, requires an additional angle parameter (0-360 degrees) |
+| `fixed_angle` | Fixed angle, requires yaw parameter (0-360 degrees), optional pitch parameter (-90~90 degrees) |
 | `horizontal` | Horizontal tracking, always faces the player horizontally |
 | `vertical` | Vertical tracking, always faces the player vertically |
 | `all` | Full tracking, always faces the player |
 
-Example: `/wh setfacing spawn fixed_angle 90`
+- `yaw`: Horizontal angle (0-360 degrees), required for `fixed_angle` mode only
+- `pitch`: Vertical tilt angle (-90~90 degrees), optional for `fixed_angle` mode, preserves previous value if omitted
+
+Examples:
+- `/wh setfacing spawn fixed_angle 90` — Rotate 90° horizontally, pitch preserved
+- `/wh setfacing spawn fixed_angle 90 90` — 90° horizontal + 90° vertical
 
 ### Click Types
 
