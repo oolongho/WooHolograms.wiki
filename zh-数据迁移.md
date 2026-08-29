@@ -40,3 +40,14 @@ WooHolograms 内置了 DecentHolograms API 兼容层，通过 `provides: DecentH
 - 自动跳过 CMI 生成的翻页按钮全息图（`#>` / `#<` 结尾）
 - `!nextpage!` 分页符自动分割为多页，每页添加翻页动作
 - `ICON:` 行自动转换为 `#ICON:` 格式
+
+## FancyHolograms 导入
+
+使用 `/wh convert fancyholograms`（别名 `fh`）导入：
+
+- 读取 `plugins/FancyHolograms/holograms.yml`（仅支持 v2 格式，v1 旧格式会提示不支持）
+- TEXT / ITEM / BLOCK 三种类型自动转换：ITEM 取材质转为 `#ICON:` 行，BLOCK 转为 `#BLOCK:` 行
+- 缩放、平移、阴影、朝向、亮度、可见距离、对齐、背景色、更新间隔等属性自动映射
+- `PERMISSION_REQUIRED` 可见性保留原权限节点 `fancyholograms.viewhologram.<名称>`，已授权限无缝迁移
+- 无法映射的属性（文本阴影、穿透显示、NPC 关联、物品 meta 等）自动忽略并在控制台提示
+- 名称冲突或非法名称自动跳过，结束显示成功/跳过/失败统计

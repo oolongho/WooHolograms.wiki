@@ -86,7 +86,7 @@ WooHolograms 的主命令支持以下别名，任选其一即可：
 
 | 命令 | 描述 | 权限 |
 | --- | --- | --- |
-| `/wh convert <holographicdisplays\|hd\|cmi>` | 从其他插件导入数据 | `wooholograms.command.convert` |
+| `/wh convert <holographicdisplays\|hd\|cmi\|fancyholograms\|fh>` | 从其他插件导入数据 | `wooholograms.command.convert` |
 | `/wh profiler [on\|off\|reset]` | 查看/控制性能分析器 | `wooholograms.command.profiler` |
 
 ## 参数说明

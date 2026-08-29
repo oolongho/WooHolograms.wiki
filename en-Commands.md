@@ -85,7 +85,7 @@ WooHolograms' main command supports the following aliases — use any of them:
 
 | Command | Description | Permission |
 | --- | --- | --- |
-| `/wh convert <holographicdisplays\|hd\|cmi>` | Import data from other plugins | `wooholograms.command.convert` |
+| `/wh convert <holographicdisplays\|hd\|cmi\|fancyholograms\|fh>` | Import data from other plugins | `wooholograms.command.convert` |
 | `/wh profiler [on\|off\|reset]` | View/control profiler | `wooholograms.command.profiler` |
 
 ## Parameter Details
