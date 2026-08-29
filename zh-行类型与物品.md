@@ -8,6 +8,8 @@
 | 多行文本                 | 使用 `\n` 换行          | `&a第一行\n&b第二行`            |
 | `#ICON:<物品>`         | 显示物品图标（ItemDisplay） | `#ICON:DIAMOND`           |
 | `#BLOCK:<方块>`        | 显示方块（BlockDisplay）  | `#BLOCK:STONE`            |
+| `#ICON:<CE物品ID>`     | CraftEngine 自定义物品    | `#ICON:simmarket:cash_register` |
+| `#BLOCK:<CE方块ID>`    | CraftEngine 自定义方块    | `#BLOCK:simmarket:shelf`  |
 | `#HEAD:<类型>:<值>`     | 显示玩家头颅              | `#HEAD:PLAYER:oolongho`      |
 | `#HEAD:URL:<Base64>` | 显示自定义皮肤头颅           | `#HEAD:URL:eyJ0ZXh0...`   |
 | `#HEAD:HDB:<ID>`     | HeadDatabase 头颅     | `#HEAD:HDB:12345`         |
@@ -45,3 +47,11 @@
 | `lore:<描述>`             | 物品描述      | `lore:&7这是描述`             |
 | `glow`                  | 发光效果      | `glow`                    |
 | `unbreakable`           | 无法破坏      | `unbreakable`             |
+
+> `name:` 与 `lore:` 的值可包含空格；CE 物品（含 `:` 的 ID）同样可叠加以上参数，参数会覆盖在 CE 物品原有外观之上。
+
+> **参数支持变量**：物品 ID 与全部参数值均支持占位符（需 PlaceholderAPI），如 `#ICON:DIAMOND_SWORD cmd:%server_custom_model%`。变量按全息图的刷新间隔周期替换（详情 GUI按钮 或 `/wh setinterval` 设置，默认 0 = 禁用自动刷新，静态省性能；使用变量建议设为 20 = 1 秒）。`cmd:` 的变量结果必须为整数，否则该参数被忽略。
+
+## CraftEngine 自定义物品/方块
+
+服务器安装 CraftEngine 时，`#ICON:`/`#BLOCK:` 可直接使用其 `namespace:path` 格式的自定义 ID（如 `#ICON:simmarket:cash_register`）。CraftEngine 离线或 ID 未注册时回退原版兜底并在控制台提示一次。命令补全（TabComplete）会自动列出已注册的 CE ID。

@@ -62,7 +62,7 @@ WooHolograms' main command supports the following aliases — use any of them:
 | Command | Description | Permission |
 | --- | --- | --- |
 | `/wh setrange <name> <range>` | Set view range (blocks) | `wooholograms.command.setrange` |
-| `/wh setinterval <name> <tick>` | Set variable update interval (ticks) | `wooholograms.command.setinterval` |
+| `/wh setinterval <name> <tick>` | Set update interval (ticks, 0=disable) | `wooholograms.command.setinterval` |
 | `/wh setpermission <name> [permission]` | Set view permission; omit to clear | `wooholograms.command.setpermission` |
 | `/wh setfacing <name> <mode> <yaw> [pitch]` | Set facing mode, see parameter details below | `wooholograms.command.setfacing` |
 | `/wh setdoublesided <name> <true\|false>` | Set double-sided display | `wooholograms.command.setdoublesided` |

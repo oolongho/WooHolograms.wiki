@@ -9,6 +9,8 @@
 | `vertical`  | Follows player view vertically, fixed horizontally  |
 | `all`       | Fully follows player view (default)      |
 
+> **Default billboard of `#ICON` / `#BLOCK` lines**: text lines default to `all`, but item/block lines without an explicit setting use `fixed` (so props don't flip as the player walks around). Adjust orientation via `/wh setfacing` or the line editor GUI; any mode explicitly set at line level (including `all`) is fully respected.
+
 ## Text Alignment
 
 Hologram-level text alignment; all text lines auto-align into unified rectangular background:

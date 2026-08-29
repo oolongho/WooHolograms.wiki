@@ -8,6 +8,8 @@
 | Multi-line text      | Use `\n` for line breaks       | `&aLine1\n&bLine2`          |
 | `#ICON:<item>`       | Display item icon (ItemDisplay)| `#ICON:DIAMOND`             |
 | `#BLOCK:<block>`     | Display block (BlockDisplay)   | `#BLOCK:STONE`              |
+| `#ICON:<CE item id>` | CraftEngine custom item        | `#ICON:simmarket:cash_register` |
+| `#BLOCK:<CE block id>` | CraftEngine custom block     | `#BLOCK:simmarket:shelf`    |
 | `#HEAD:<type>:<value>` | Display player head          | `#HEAD:PLAYER:oolongho`        |
 | `#HEAD:URL:<Base64>` | Custom skin head               | `#HEAD:URL:eyJ0ZXh0...`     |
 | `#HEAD:HDB:<ID>`     | HeadDatabase head              | `#HEAD:HDB:12345`           |
@@ -45,3 +47,11 @@ Additional parameters after `#ICON`:
 | `lore:<lore>`           | Item description      | `lore:&7Description`           |
 | `glow`                  | Glow effect           | `glow`                         |
 | `unbreakable`           | Unbreakable           | `unbreakable`                  |
+
+> `name:` and `lore:` values may contain spaces; CE items (IDs containing `:`) also accept these parameters, applied on top of the CE item's own appearance.
+
+> **Placeholders in parameters**: both the item ID and all parameter values support placeholders (requires PlaceholderAPI), e.g. `#ICON:DIAMOND_SWORD cmd:%server_custom_model%`. Placeholders are resolved at the hologram's update interval (set via the button in the detail GUI or `/wh setinterval`; default 0 = auto-refresh disabled for static performance, set 20 = 1s when using placeholders). The resolved `cmd:` value must be an integer, otherwise the parameter is ignored.
+
+## CraftEngine Custom Items/Blocks
+
+When CraftEngine is installed, `#ICON:`/`#BLOCK:` accept custom IDs in `namespace:path` form (e.g. `#ICON:simmarket:cash_register`). If CraftEngine is offline or the ID is unregistered, the vanilla fallback applies with a one-time console warning. Tab completion lists registered CE IDs automatically.

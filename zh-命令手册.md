@@ -63,7 +63,7 @@ WooHolograms 的主命令支持以下别名，任选其一即可：
 | 命令 | 描述 | 权限 |
 | --- | --- | --- |
 | `/wh setrange <名称> <范围>` | 设置显示范围（格） | `wooholograms.command.setrange` |
-| `/wh setinterval <名称> <tick>` | 设置变量更新间隔（tick） | `wooholograms.command.setinterval` |
+| `/wh setinterval <名称> <tick>` | 设置刷新间隔（tick，0=禁用） | `wooholograms.command.setinterval` |
 | `/wh setpermission <名称> [权限]` | 设置查看权限，不带权限参数则清除 | `wooholograms.command.setpermission` |
 | `/wh setfacing <名称> <模式> <yaw> [pitch]` | 设置朝向模式，详见下方参数说明 | `wooholograms.command.setfacing` |
 | `/wh setdoublesided <名称> <true\|false>` | 设置双面显示 | `wooholograms.command.setdoublesided` |
